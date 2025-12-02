@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Style Sheet – Naveen Portfolio</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&family=Roboto:wght@400&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      margin: 0;
+      padding: 40px 20px;
+      font-family: "Roboto", sans-serif;
+      background: #ffffff;
+      color: #000000;
+      text-align: center;
+    }
+
+    h1 {
+      font-family: "Montserrat", serif;
+      font-size: 28px;
+      font-weight: 600;
+      margin-bottom: 30px;
+      letter-spacing: 1px;
+    }
+
+    .palette-row {
+      display: flex;
+      justify-content: center;
+      width: 600px;
+      max-width: 100%;
+      margin: 0 auto 40px;
+    }
+
+    .swatch {
+      flex: 1;
+      height: 120px;
+      display: flex;
+      align-items: flex-end;
+      justify-content: center;
+      font-size: 14px;
+      font-weight: 500;
+      padding-bottom: 8px;
+      box-sizing: border-box;
+      color: #ffffff;
+    }
+
+    .swatch.blue1 {
+      background: #0D47A1;
+    }
+
+    .swatch.blue2 {
+      background: #1976D2;
+    }
+
+    .swatch.light {
+      background: #F5F7FA;
+      color: #000000;
+    }
+
+    .swatch.text {
+      background: #212121;
+    }
+
+    .text-section {
+      max-width: 600px;
+      margin: 0 auto;
+      text-align: left;
+    }
+
+    .line {
+      font-family: "Montserrat", serif;
+      font-size: 22px;
+      margin: 10px 0;
+      font-weight: 500;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>COLOUR PALETTE</h1>
+
+  <div class="palette-row">
+    <div class="swatch blue1">0D47A1</div>
+    <div class="swatch blue2">1976D2</div>
+    <div class="swatch light">F5F7FA</div>
+    <div class="swatch text">212121</div>
+  </div>
+
+  <div class="text-section">
+    <div class="line">Title – Montserrat – 32 Size</div>
+    <div class="line">Header 1 – Montserrat – 24 Size</div>
+    <div class="line">Header 2 – Roboto – 18 Size</div>
+    <div class="line">Body – Roboto – 16 Size</div>
+  </div>
+
+</body>
+</html>
